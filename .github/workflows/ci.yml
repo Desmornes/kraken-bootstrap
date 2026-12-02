@@ -1,5 +1,4 @@
-
-name: Premiere CI
+name: ci
 
 on:
   push:
@@ -13,3 +12,5 @@ permissions:
 jobs:
   kraken:
     uses: Desmornes/kraken/.github/workflows/kraken.yml@main
+    secrets:
+      KRAKEN_DEPLOY_KEY: ${{ secrets.KRAKEN_DEPLOY_KEY }}
