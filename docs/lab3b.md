@@ -1,0 +1,3 @@
+- SHA du commit de déploiement : `3aeff9e80b495d34653ccfda8c26bd2b9ecfff5f`
+- Run ID Airflow (success) : `manual__2026-12-02T10:09:36.880095+00:00`
+- SHA du commit de rollback : `5c9d669ca7afd5ddbd81a39303b5313571635d91`
